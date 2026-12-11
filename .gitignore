@@ -485,8 +485,3 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
-
-# Archivos de datos privados (mensaje e imagenes)
-TextoRaiz.*
-imagenRaiz.*
-imagenCifrada.*
